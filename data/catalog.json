@@ -1,0 +1,69 @@
+{
+  
+  "schemaVersion": 1,
+  
+  "description": "Public Wi-Fi metadata catalog for Chỉa Sẻ. Never put passwords, tokens, or private network credentials here.",
+  
+  "spots": [
+    
+    {
+      
+      "id": "cafe-lat",
+      
+      "name": "LAT Coffee & Tea",
+      
+      "venue": "12 Nguyễn Huệ",
+      
+      "latitude": 10.7757,
+      
+      "longitude": 106.7004,
+      
+      "access": "owner_approval_required",
+      
+      "verified": true
+      
+    },
+    
+    {
+      
+      "id": "studio-26",
+      
+      "name": "Studio 26",
+      
+      "venue": "26 Lê Lợi",
+      
+      "latitude": 10.7739,
+      
+      "longitude": 106.7015,
+      
+      "access": "owner_approval_required",
+      
+      "verified": true
+      
+    }
+    
+  ]
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
